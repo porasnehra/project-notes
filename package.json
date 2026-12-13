@@ -1,0 +1,32 @@
+{
+  "name": "lecturesnap-ai",
+  "version": "1.0.0",
+  "description": "YouTube lecture to exam-ready study notes Chrome Extension (MV3)",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build && vite build --config vite.background.config.ts && vite build --config vite.content.config.ts",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@google/genai": "^3.9.0",
+    "katex": "^0.19.1",
+    "lucide-react": "^1.91.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/chrome": "^0.3.10",
+    "@types/katex": "^0.16.8",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "jsdom": "^31.3.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  }
+}
