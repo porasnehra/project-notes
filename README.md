@@ -4,6 +4,12 @@ A **Manifest V3 Chrome Extension** that converts any YouTube lecture video into 
 
 ---
 
+## Demo
+
+[Watch the LectureSnap AI Demo Video](./demo%20video.mp4)
+
+---
+
 ## Features
 
 - **YouTube Player Integration & Side Panel**: Injects a quick-launch button directly into the YouTube player controls (`ytp-right-controls`) to open the Chrome Side Panel without disturbing YouTube's layout.
