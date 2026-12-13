@@ -16,15 +16,22 @@ A **Manifest V3 Chrome Extension** that converts any YouTube lecture video into 
 
 ---
 
-## Prerequisites
+## Installation
 
-- [Node.js](https://nodejs.org/) (v20+ recommended)
-- Google Chrome (or any Chromium-based browser supporting Manifest V3 Side Panel)
-- A Gemini API key from [Google AI Studio](https://aistudio.google.com/)
+### Option 1: Quick Install from GitHub Releases (No Node.js Required)
+
+1. Go to the [Releases](https://github.com/porasnehra/project-notes/releases) page and download the latest `lecturesnap-ai-extension.zip`.
+2. Extract the `.zip` into a permanent folder on your computer (make sure `manifest.json` is inside the extracted folder).
+3. Open `chrome://extensions` in Google Chrome.
+4. Enable **Developer mode** using the toggle in the top-right corner.
+5. Click **Load unpacked** and select the extracted folder.
 
 ---
 
-## Installation & Build from Source
+### Option 2: Build from Source (For Developers)
+
+> **Prerequisites**: [Node.js](https://nodejs.org/) (v20+ recommended) and Google Chrome.
+> `node_modules/` and `dist/` are excluded from Git and generated locally by the commands below.
 
 1. **Clone the repository**
    ```bash
@@ -32,30 +39,23 @@ A **Manifest V3 Chrome Extension** that converts any YouTube lecture video into 
    cd project-notes
    ```
 
-2. **Install dependencies**
+2. **Install dependencies** (creates `node_modules/`)
    ```bash
    npm install
    ```
 
-3. **Build the extension**
+3. **Build the extension** (creates `dist/`)
    ```bash
    npm run build
    ```
-   This compiles TypeScript and outputs the ready-to-load Chrome extension into the `dist/` folder.
 
 4. *(Optional)* **Run unit tests**
    ```bash
    npm test
    ```
 
----
-
-## Load the Extension in Chrome
-
-1. Open `chrome://extensions` in Google Chrome.
-2. Enable **Developer mode** using the toggle in the top-right corner.
-3. Click **Load unpacked**.
-4. Select the generated `dist/` folder inside `project-notes`.
+5. **Load `dist/` in Chrome**
+   - Open `chrome://extensions`, enable **Developer mode**, click **Load unpacked**, and select the generated `dist/` folder.
 
 ---
 
@@ -63,7 +63,7 @@ A **Manifest V3 Chrome Extension** that converts any YouTube lecture video into 
 
 1. **Configure Your API Key**
    - Click the **LectureSnap AI** toolbar icon (or the whiteboard icon inside a YouTube video's player bar) to open the Side Panel.
-   - Switch to the **Settings** tab, paste your Gemini API key, choose your preferred Gemini Vision model (defaults to **Gemini 3.8 Flash**), and click **Save Settings**.
+   - Switch to the **Settings** tab, paste a Gemini API key from [Google AI Studio](https://aistudio.google.com/), choose your preferred Gemini Vision model (defaults to **Gemini 3.8 Flash**), and click **Save Settings**.
 
 2. **Generate Study Notes**
    - Open any YouTube lecture video (`https://www.youtube.com/watch?v=...`).
